@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+
+            display: flex;
+            justify-content: space-between;
+            border-radius: 12px;
+            align-items: center;
+            flex-direction: row;
+            padding: 1rem 2rem 1rem 2rem;
+            background-color: #000;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .logo{
+            text-transform: uppercase;
+            color: #fff;
+        }
+
+        .ul{
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .li{
+            color: #f0f0f0;
+        }
+
+        .bgyellow{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #000;
+            background-color: rgb(182, 255, 72);
+            border-radius: 48px;
+            width: 6rem;
+            height: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <script>
+
+        let main = document.createElement("div")
+        main.className = "main"
+
+        document.body.appendChild(main)
+
+        let logo = document.createElement("a")
+        logo.className = "logo"
+        logo.innerText = "logo"
+
+        main.appendChild(logo)
+
+        let ul = document.createElement("ul")
+        ul.className = "ul"
+
+        main.appendChild(ul)
+
+        let lifirst = document.createElement("li")
+        lifirst.className = "li"
+        lifirst.innerText = "About us"
+
+        ul.appendChild(lifirst)
+
+        let lisecond = document.createElement("li")
+        lisecond.className = "li"
+        lisecond.innerText = "Portfolio"
+
+        ul.appendChild(lisecond)
+
+        let lithird = document.createElement("li")
+        lithird.className = "li"
+        lithird.innerText = "Services"
+        
+        ul.appendChild(lithird)
+
+        let lifourth = document.createElement("li")
+        lifourth.className = "bgyellow"
+        lifourth.innerText = "Contact us"
+
+        ul.appendChild(lifourth)
+    </script>
+</body>
+</html>
